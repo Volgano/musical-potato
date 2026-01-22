@@ -1,0 +1,29 @@
+/* GENERAL STYLES */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', 'Comic Sans MS', sans-serif;
+  overflow-x: hidden;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+}
